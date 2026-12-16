@@ -1,9 +1,9 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ALLOCATE Â· Presentation Deck (16 Slides)</title>
+  <title>ALLOCATE · Presentation Deck (16 Slides)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -256,8 +256,8 @@
   <header class="topbar">
     <div class="topbar-left">
       <span>Algorithm Design &amp; Analysis</span>
-      <span>Â·</span>
-      <a href="https://mohamed443.pythonanywhere.com" target="_blank" rel="noopener" style="color: var(--lime);">Open Live App â†—</a>
+      <span>·</span>
+      <a href="https://mohamed443.pythonanywhere.com" target="_blank" rel="noopener" style="color: var(--lime);">Open Live App ↗</a>
     </div>
     <div class="wordmark">ALLOCATE</div>
     <div class="topbar-right">
@@ -274,7 +274,7 @@
 
     <!-- 01: TITLE & TEAM -->
     <section class="slide is-active" data-scene="inventory" data-title="Title & Team">
-      <div class="kicker">Practical Exam Â· Algorithm Design &amp; Analysis</div>
+      <div class="kicker">Practical Exam · Algorithm Design &amp; Analysis</div>
       <h1>Smart Resource Allocation &amp; Optimization</h1>
       <p class="lead">An in-memory Python algorithmic system and interactive dark web platform for sorting, linear-time selection, complexity verification, and 0/1 Knapsack optimization.</p>
       <div class="bento">
@@ -289,7 +289,7 @@
 
     <!-- 02: PROBLEM STATEMENT -->
     <section class="slide" data-scene="inventory" data-title="Problem Statement">
-      <div class="kicker">01 Â· Problem Overview</div>
+      <div class="kicker">01 · Problem Overview</div>
       <h2>Optimizing a large product inventory at scale</h2>
       <p class="lead">A company manages up to 100,000+ products and needs fast, provably sound algorithms to organize inventory, query specific ranks, and maximize profit under carrying limits.</p>
       <div class="grid-2">
@@ -315,18 +315,18 @@
 
     <!-- 03: SYNTHETIC DATA GENERATION -->
     <section class="slide" data-scene="inventory" data-title="Synthetic Data (randint)">
-      <div class="kicker">02 Â· Data Generation</div>
+      <div class="kicker">02 · Data Generation</div>
       <h2>Synthetic catalog via <code>np.random.randint</code></h2>
       <p class="lead">Every product attribute is sampled uniformly over bounded integer ranges using NumPy.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Attribute</th><th>Key</th><th>Range (inclusive)</th><th>Role Across Tasks</th></tr></thead>
           <tbody>
-            <tr><td>Product ID</td><td><code>id</code></td><td>1 â€¦ n</td><td>Sequential identifier</td></tr>
-            <tr><td>Price</td><td><code>price</code></td><td class="hl">10 â€¦ 1,000</td><td>Sorting key (Task 1) &amp; cheapest/median selection (Task 2)</td></tr>
-            <tr><td>Weight</td><td><code>weight</code></td><td>1 â€¦ 50</td><td>Capacity constraint wáµ¢ for 0/1 Knapsack (Task 4)</td></tr>
-            <tr><td>Priority</td><td><code>priority</code></td><td>1 â€¦ 5</td><td>Business priority indicator</td></tr>
-            <tr><td>Expected Profit</td><td><code>profit</code></td><td class="am">5 â€¦ 500</td><td>Sorting key (Task 1), top-k selection (Task 2), Knapsack páµ¢</td></tr>
+            <tr><td>Product ID</td><td><code>id</code></td><td>1 … n</td><td>Sequential identifier</td></tr>
+            <tr><td>Price</td><td><code>price</code></td><td class="hl">10 … 1,000</td><td>Sorting key (Task 1) &amp; cheapest/median selection (Task 2)</td></tr>
+            <tr><td>Weight</td><td><code>weight</code></td><td>1 … 50</td><td>Capacity constraint wᵢ for 0/1 Knapsack (Task 4)</td></tr>
+            <tr><td>Priority</td><td><code>priority</code></td><td>1 … 5</td><td>Business priority indicator</td></tr>
+            <tr><td>Expected Profit</td><td><code>profit</code></td><td class="am">5 … 500</td><td>Sorting key (Task 1), top-k selection (Task 2), Knapsack pᵢ</td></tr>
           </tbody>
         </table>
       </div>
@@ -335,13 +335,13 @@
 
     <!-- 04: SYSTEM ARCHITECTURE -->
     <section class="slide" data-scene="inventory" data-title="System Architecture">
-      <div class="kicker">03 Â· System Architecture</div>
+      <div class="kicker">03 · System Architecture</div>
       <h2>Shared algorithm core powering both Web &amp; CLI</h2>
       <p class="lead">Both the Flask REST API (<code>app.py</code>) and console exam runner (<code>main.py</code>) invoke the exact same pure-Python modules.</p>
       <div class="pipe">
         <div class="pipe-box"><strong>1. NumPy Generator</strong><span><code>algorithms/data.py</code> generates n products + histograms</span></div>
         <div class="pipe-box"><strong>2. Pure-Python Core</strong><span><code>sorting.py</code>, <code>selection.py</code>, <code>knapsack.py</code></span></div>
-        <div class="pipe-box"><strong>3. Flask JSON API</strong><span>In-memory <code>STATE</code> Â· <code>/api/sort</code>, <code>/select</code>, <code>/knapsack</code></span></div>
+        <div class="pipe-box"><strong>3. Flask JSON API</strong><span>In-memory <code>STATE</code> · <code>/api/sort</code>, <code>/select</code>, <code>/knapsack</code></span></div>
         <div class="pipe-box"><strong>4. Responsive Dark UI</strong><span>SVG charts, DP heatmap &amp; 5 full-page kinetic scenes</span></div>
       </div>
       <div class="bento cols-4">
@@ -353,9 +353,9 @@
     </section>
 
     <!-- 05: TASK 1 MERGE SORT -->
-    <section class="slide" data-scene="sorting" data-title="Task 1 Â· Merge Sort">
-      <div class="kicker">04 Â· Task 1 â€” Sorting Algorithms</div>
-      <h2>Merge Sort: guaranteed Î˜(n log n) &amp; stable</h2>
+    <section class="slide" data-scene="sorting" data-title="Task 1 · Merge Sort">
+      <div class="kicker">04 · Task 1 — Sorting Algorithms</div>
+      <h2>Merge Sort: guaranteed Θ(n log n) &amp; stable</h2>
       <p class="lead">A classic Divide &amp; Conquer algorithm that splits the array in half, sorts recursively, and merges in linear time.</p>
       <div class="grid-2">
         <div class="card forest">
@@ -370,8 +370,8 @@
         <div class="card">
           <h3>Complexity Profile</h3>
           <div class="bento cols-2" style="margin-top:10px">
-            <div class="bento-cell"><div class="lbl">BEST / AVG / WORST</div><div class="big lime">Î˜(n log n)</div></div>
-            <div class="bento-cell"><div class="lbl">EXTRA SPACE</div><div class="big">Î˜(n)</div></div>
+            <div class="bento-cell"><div class="lbl">BEST / AVG / WORST</div><div class="big lime">Θ(n log n)</div></div>
+            <div class="bento-cell"><div class="lbl">EXTRA SPACE</div><div class="big">Θ(n)</div></div>
             <div class="bento-cell"><div class="lbl">STABILITY</div><div class="val lime">Stable</div></div>
             <div class="bento-cell"><div class="lbl">DETERMINISTIC</div><div class="val">Yes</div></div>
           </div>
@@ -380,8 +380,8 @@
     </section>
 
     <!-- 06: TASK 1 RANDOMIZED QUICKSORT -->
-    <section class="slide" data-scene="sorting" data-title="Task 1 Â· Randomized QuickSort">
-      <div class="kicker">05 Â· Task 1 â€” Sorting Algorithms</div>
+    <section class="slide" data-scene="sorting" data-title="Task 1 · Randomized QuickSort">
+      <div class="kicker">05 · Task 1 — Sorting Algorithms</div>
       <h2>Randomized QuickSort with 3-way partitioning</h2>
       <p class="lead">In-place randomized partitioning designed specifically to stay fast on integer datasets with heavy duplicates.</p>
       <div class="grid-2">
@@ -391,14 +391,14 @@
             <li><code>np.random.randint(10, 1001)</code> produces only 991 distinct prices across 100,000 products (~100 duplicates per value).</li>
             <li>Standard 2-way QuickSort degrades on duplicates.</li>
             <li><strong>Dijkstra's 3-way partition</strong> splits into <code>&lt; pivot</code>, <code>== pivot</code>, and <code>&gt; pivot</code>, locking all equal keys in place in one pass.</li>
-            <li><strong>Stack safety:</strong> Recurses on the smaller side and loops on the larger side â†’ guaranteed <strong>O(log n)</strong> stack depth.</li>
+            <li><strong>Stack safety:</strong> Recurses on the smaller side and loops on the larger side → guaranteed <strong>O(log n)</strong> stack depth.</li>
           </ul>
         </div>
         <div class="card forest">
           <h3>Complexity Profile</h3>
           <div class="bento cols-2" style="margin-top:10px">
-            <div class="bento-cell"><div class="lbl">EXPECTED TIME</div><div class="big amber">Î˜(n log n)</div></div>
-            <div class="bento-cell"><div class="lbl">WORST CASE</div><div class="big muted">Î˜(nÂ²)</div></div>
+            <div class="bento-cell"><div class="lbl">EXPECTED TIME</div><div class="big amber">Θ(n log n)</div></div>
+            <div class="bento-cell"><div class="lbl">WORST CASE</div><div class="big muted">Θ(n²)</div></div>
             <div class="bento-cell"><div class="lbl">STACK SPACE</div><div class="val lime">O(log n) in-place</div></div>
             <div class="bento-cell"><div class="lbl">STABILITY</div><div class="val">Not stable</div></div>
           </div>
@@ -407,9 +407,9 @@
     </section>
 
     <!-- 07: TASK 1 BENCHMARK -->
-    <section class="slide" data-scene="sorting" data-title="Task 1 Â· Experimental Benchmark">
-      <div class="kicker">06 Â· Experimental Results</div>
-      <h2>Benchmarking 100 â†’ 100,000 products</h2>
+    <section class="slide" data-scene="sorting" data-title="Task 1 · Experimental Benchmark">
+      <div class="kicker">06 · Experimental Results</div>
+      <h2>Benchmarking 100 → 100,000 products</h2>
       <p class="lead">Wall-clock timings from <code>python main.py</code> (best of repeats), verified 100% identical to Python's <code>sorted()</code>.</p>
       <div class="grid-2">
         <div class="table-wrap" style="margin-top:0">
@@ -429,14 +429,14 @@
           <div class="bar-row"><span>Merge Sort</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span>774.7 ms</span></div>
           <div class="bar-row"><span>QuickSort</span><div class="bar-track"><div class="bar-fill amber" style="width:64%"></div></div><span>497.1 ms</span></div>
           <div class="bar-row"><span>sorted() (C)</span><div class="bar-track"><div class="bar-fill sage" style="width:6%"></div></div><span>43.2 ms</span></div>
-          <p style="margin-top:16px"><strong>Takeaway:</strong> QuickSort is <strong>1.5Ã—â€“1.7Ã— faster</strong> at large n thanks to in-place swaps and 3-way duplicate collapsing, while Merge Sort copies every element at each level.</p>
+          <p style="margin-top:16px"><strong>Takeaway:</strong> QuickSort is <strong>1.5×–1.7× faster</strong> at large n thanks to in-place swaps and 3-way duplicate collapsing, while Merge Sort copies every element at each level.</p>
         </div>
       </div>
     </section>
 
     <!-- 08: TASK 2 SELECTION ALGORITHMS -->
-    <section class="slide" data-scene="selection" data-title="Task 2 Â· Selection Algorithms">
-      <div class="kicker">07 Â· Task 2 â€” Linear-Time Selection</div>
+    <section class="slide" data-scene="selection" data-title="Task 2 · Selection Algorithms">
+      <div class="kicker">07 · Task 2 — Linear-Time Selection</div>
       <h2>Querying ranked products without sorting</h2>
       <p class="lead">Two selection algorithms implemented in <code>algorithms/selection.py</code> for 1-based rank queries:</p>
       <div class="grid-3">
@@ -448,116 +448,116 @@
         <div class="card">
           <h3>Median Price</h3>
           <p><code>median_price(items)</code></p>
-          <p class="muted">Selects rank âŒŠn/2âŒ‹ + 1 (averaging the two middle values for even n).</p>
+          <p class="muted">Selects rank ⌊n/2⌋ + 1 (averaging the two middle values for even n).</p>
         </div>
         <div class="card">
           <h3 class="amber">k-th Most Profitable</h3>
-          <p><code>randomized_select(items, nâˆ’k+1, "profit")</code></p>
-          <p class="muted">Maps k-th largest to (n âˆ’ k + 1)-th smallest in O(1).</p>
+          <p><code>randomized_select(items, n−k+1, "profit")</code></p>
+          <p class="muted">Maps k-th largest to (n − k + 1)-th smallest in O(1).</p>
         </div>
       </div>
       <div class="grid-2" style="margin-top:16px">
-        <div class="card"><h3>Randomized Quickselect (Primary)</h3><p>3-way partitions around a random pivot and recurses into <strong>only one side</strong>. Expected <strong>Î˜(n)</strong>, worst case Î˜(nÂ²).</p></div>
-        <div class="card"><h3>Median of Medians / BFPRT</h3><p>Deterministic pivot via groups of 5, eliminating â‰¥ 30% per step: <code>T(n) â‰¤ T(n/5) + T(7n/10) + Î˜(n) = Î˜(n)</code> worst case.</p></div>
+        <div class="card"><h3>Randomized Quickselect (Primary)</h3><p>3-way partitions around a random pivot and recurses into <strong>only one side</strong>. Expected <strong>Θ(n)</strong>, worst case Θ(n²).</p></div>
+        <div class="card"><h3>Median of Medians / BFPRT</h3><p>Deterministic pivot via groups of 5, eliminating ≥ 30% per step: <code>T(n) ≤ T(n/5) + T(7n/10) + Θ(n) = Θ(n)</code> worst case.</p></div>
       </div>
     </section>
 
     <!-- 09: TASK 2 WHY SELECTION BEATS SORTING -->
-    <section class="slide" data-scene="selection" data-title="Task 2 Â· Selection vs. Sorting">
-      <div class="kicker">08 Â· Task 2 â€” Efficiency Proof</div>
+    <section class="slide" data-scene="selection" data-title="Task 2 · Selection vs. Sorting">
+      <div class="kicker">08 · Task 2 — Efficiency Proof</div>
       <h2>Why selection beats full sorting for one rank</h2>
-      <p class="lead">Any comparison sort needs Î©(n log n) comparisons because it must order every element. Selection stops as soon as position k is fixed.</p>
+      <p class="lead">Any comparison sort needs Ω(n log n) comparisons because it must order every element. Selection stops as soon as position k is fixed.</p>
       <div class="card forest" style="margin-top:20px">
-        <h3 class="lime">Geometric Shrinkage: T(n) = T(n/2) + Î˜(n)</h3>
-        <div class="formula">Work â‰ˆ n + n/2 + n/4 + n/8 + â€¦ â‰¤ 2n = Î˜(n)</div>
+        <h3 class="lime">Geometric Shrinkage: T(n) = T(n/2) + Θ(n)</h3>
+        <div class="formula">Work ≈ n + n/2 + n/4 + n/8 + … ≤ 2n = Θ(n)</div>
         <p>In live verification on <strong>n = 100,000 products</strong>, Quickselect pinpointed the 5th cheapest product in only <strong>9 partition rounds</strong>, matching Merge Sort's exact sorted output:</p>
         <div class="shrink-flow">
-          <span class="shrink-step">100,000</span><span class="shrink-arrow">â†’</span>
-          <span class="shrink-step">~48,000</span><span class="shrink-arrow">â†’</span>
-          <span class="shrink-step">~22,000</span><span class="shrink-arrow">â†’</span>
-          <span class="shrink-step">~9,500</span><span class="shrink-arrow">â†’</span>
-          <span class="shrink-step">â€¦</span><span class="shrink-arrow">â†’</span>
+          <span class="shrink-step">100,000</span><span class="shrink-arrow">→</span>
+          <span class="shrink-step">~48,000</span><span class="shrink-arrow">→</span>
+          <span class="shrink-step">~22,000</span><span class="shrink-arrow">→</span>
+          <span class="shrink-step">~9,500</span><span class="shrink-arrow">→</span>
+          <span class="shrink-step">…</span><span class="shrink-arrow">→</span>
           <span class="shrink-step final">Exact k-th item (9 rounds)</span>
         </div>
       </div>
     </section>
 
     <!-- 10: TASK 3 MERGE SORT RECURRENCE -->
-    <section class="slide" data-scene="report" data-title="Task 3 Â· Merge Sort Recurrence">
-      <div class="kicker">09 Â· Task 3 â€” Divide &amp; Conquer Analysis</div>
+    <section class="slide" data-scene="report" data-title="Task 3 · Merge Sort Recurrence">
+      <div class="kicker">09 · Task 3 — Divide &amp; Conquer Analysis</div>
       <h2>Solving the Merge Sort recurrence</h2>
-      <div class="formula">T(n) = 2 Â· T(n/2) + c Â· n,       T(1) = c</div>
+      <div class="formula">T(n) = 2 · T(n/2) + c · n,       T(1) = c</div>
       <div class="grid-2">
         <div class="card forest">
-          <h3 class="lime">Method 1 Â· Recursion Tree</h3>
+          <h3 class="lime">Method 1 · Recursion Tree</h3>
           <ul>
-            <li>Level <em>j</em> contains <code>2Ê²</code> sub-problems, each of size <code>n / 2Ê²</code>.</li>
-            <li>Merge cost at level <em>j</em>: <code>2Ê² Â· c(n / 2Ê²) = c Â· n</code>.</li>
-            <li>Tree depth: <code>logâ‚‚ n + 1</code> levels.</li>
-            <li>Total cost: <code>T(n) = c Â· n Â· (logâ‚‚ n + 1) = Î˜(n log n)</code>.</li>
+            <li>Level <em>j</em> contains <code>2ʲ</code> sub-problems, each of size <code>n / 2ʲ</code>.</li>
+            <li>Merge cost at level <em>j</em>: <code>2ʲ · c(n / 2ʲ) = c · n</code>.</li>
+            <li>Tree depth: <code>log₂ n + 1</code> levels.</li>
+            <li>Total cost: <code>T(n) = c · n · (log₂ n + 1) = Θ(n log n)</code>.</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Method 2 Â· Master Theorem</h3>
+          <h3>Method 2 · Master Theorem</h3>
           <ul>
-            <li>Parameters: <code>a = 2</code>, <code>b = 2</code>, <code>f(n) = Î˜(n)</code>.</li>
-            <li>Critical exponent: <code>n^(log_b a) = n^(logâ‚‚ 2) = n</code>.</li>
-            <li>Since <code>f(n) = Î˜(n^(log_b a))</code>, <strong>Case 2</strong> applies.</li>
-            <li>Solution: <code>T(n) = Î˜(n log n)</code> for all inputs.</li>
+            <li>Parameters: <code>a = 2</code>, <code>b = 2</code>, <code>f(n) = Θ(n)</code>.</li>
+            <li>Critical exponent: <code>n^(log_b a) = n^(log₂ 2) = n</code>.</li>
+            <li>Since <code>f(n) = Θ(n^(log_b a))</code>, <strong>Case 2</strong> applies.</li>
+            <li>Solution: <code>T(n) = Θ(n log n)</code> for all inputs.</li>
           </ul>
         </div>
       </div>
     </section>
 
     <!-- 11: TASK 3 QUICKSORT & THEORY VS EXPERIMENT -->
-    <section class="slide" data-scene="report" data-title="Task 3 Â· Theory vs. Experiment">
-      <div class="kicker">10 Â· Task 3 â€” Expected Time &amp; Empirical Fit</div>
+    <section class="slide" data-scene="report" data-title="Task 3 · Theory vs. Experiment">
+      <div class="kicker">10 · Task 3 — Expected Time &amp; Empirical Fit</div>
       <h2>Randomized QuickSort &amp; theory vs. experiment</h2>
       <div class="grid-2">
         <div class="card">
           <h3 class="amber">Expected Comparisons Derivation</h3>
-          <p>Let sorted keys be zâ‚ &lt; zâ‚‚ &lt; â€¦ &lt; zâ‚™. Elements záµ¢ and zâ±¼ are compared iff one of them is the first pivot picked from {záµ¢ â€¦ zâ±¼}, with probability <code>2 / (j âˆ’ i + 1)</code>:</p>
-          <div class="formula">E[X] = Î£áµ¢&lt;â±¼ 2/(jâˆ’i+1) â‰¤ 2n Â· Hâ‚™ = O(n log n)</div>
-          <p class="muted">No specific input is adversarialâ€”expected Î˜(n log n) holds for every input.</p>
+          <p>Let sorted keys be z₁ &lt; z₂ &lt; … &lt; zₙ. Elements zᵢ and zⱼ are compared iff one of them is the first pivot picked from {zᵢ … zⱼ}, with probability <code>2 / (j − i + 1)</code>:</p>
+          <div class="formula">E[X] = Σᵢ&lt;ⱼ 2/(j−i+1) ≤ 2n · Hₙ = O(n log n)</div>
+          <p class="muted">No specific input is adversarial—expected Θ(n log n) holds for every input.</p>
         </div>
         <div class="card forest">
-          <h3 class="lime">Theory vs. Experiment (1k â†’ 100k)</h3>
+          <h3 class="lime">Theory vs. Experiment (1k → 100k)</h3>
           <div class="bento cols-2" style="margin-top:10px">
-            <div class="bento-cell"><div class="lbl">PREDICTED n logâ‚‚ n</div><div class="big lime">166Ã—</div></div>
-            <div class="bento-cell"><div class="lbl">MERGE MEASURED</div><div class="big">194Ã—</div></div>
-            <div class="bento-cell"><div class="lbl">QUICK MEASURED</div><div class="big amber">127Ã—</div></div>
-            <div class="bento-cell"><div class="lbl">QUADRATIC O(nÂ²)</div><div class="big muted">10,000Ã—</div></div>
+            <div class="bento-cell"><div class="lbl">PREDICTED n log₂ n</div><div class="big lime">166×</div></div>
+            <div class="bento-cell"><div class="lbl">MERGE MEASURED</div><div class="big">194×</div></div>
+            <div class="bento-cell"><div class="lbl">QUICK MEASURED</div><div class="big amber">127×</div></div>
+            <div class="bento-cell"><div class="lbl">QUADRATIC O(n²)</div><div class="big muted">10,000×</div></div>
           </div>
-          <p style="margin-top:12px">Merge's ratio <code>T(n)/(n logâ‚‚ n)</code> stays nearly flat (<strong>401 â†’ 466 ns</strong>), confirming Î˜(n log n).</p>
+          <p style="margin-top:12px">Merge's ratio <code>T(n)/(n log₂ n)</code> stays nearly flat (<strong>401 → 466 ns</strong>), confirming Θ(n log n).</p>
         </div>
       </div>
     </section>
 
     <!-- 12: TASK 4 KNAPSACK MODEL -->
-    <section class="slide" data-scene="knapsack" data-title="Task 4 Â· Knapsack Formulation">
-      <div class="kicker">11 Â· Task 4 â€” Dynamic Programming</div>
+    <section class="slide" data-scene="knapsack" data-title="Task 4 · Knapsack Formulation">
+      <div class="kicker">11 · Task 4 — Dynamic Programming</div>
       <h2>0/1 Knapsack: mathematical model &amp; recurrence</h2>
-      <div class="formula">maximise   Î£áµ¢â‚Œâ‚â¿ páµ¢ xáµ¢     subject to     Î£áµ¢â‚Œâ‚â¿ wáµ¢ xáµ¢ â‰¤ W,     xáµ¢ âˆˆ {0, 1}</div>
+      <div class="formula">maximise   Σᵢ₌₁ⁿ pᵢ xᵢ     subject to     Σᵢ₌₁ⁿ wᵢ xᵢ ≤ W,     xᵢ ∈ {0, 1}</div>
       <div class="grid-2">
         <div class="card">
           <h3>DP State Definition</h3>
           <p><code>DP[i][w]</code> = maximum expected profit achievable using only the first <em>i</em> products with carrying capacity <em>w</em>.</p>
-          <p style="margin-top:12px"><strong>Base Case:</strong> <code>DP[0][w] = 0</code> for all 0 â‰¤ w â‰¤ W (zero products yield zero profit).</p>
+          <p style="margin-top:12px"><strong>Base Case:</strong> <code>DP[0][w] = 0</code> for all 0 ≤ w ≤ W (zero products yield zero profit).</p>
           <p style="margin-top:12px"><strong>Optimal Answer:</strong> <code>DP[n][W]</code>.</p>
         </div>
         <div class="card forest">
           <h3 class="lime">Recurrence Relation</h3>
-          <div class="formula">DP[i][w] = DP[i-1][w]                       if wáµ¢ &gt; w
+          <div class="formula">DP[i][w] = DP[i-1][w]                       if wᵢ &gt; w
          = max(DP[i-1][w],
-               páµ¢ + DP[i-1][w - wáµ¢])        otherwise</div>
-          <p class="muted">At each item, either skip it (keep row iâˆ’1) or include it if it fits and gain profit páµ¢.</p>
+               pᵢ + DP[i-1][w - wᵢ])        otherwise</div>
+          <p class="muted">At each item, either skip it (keep row i−1) or include it if it fits and gain profit pᵢ.</p>
         </div>
       </div>
     </section>
 
     <!-- 13: TASK 4 RECONSTRUCTION & COMPLEXITY -->
-    <section class="slide" data-scene="knapsack" data-title="Task 4 Â· Backtracking & Complexity">
-      <div class="kicker">12 Â· Task 4 â€” Solution Reconstruction</div>
+    <section class="slide" data-scene="knapsack" data-title="Task 4 · Backtracking & Complexity">
+      <div class="kicker">12 · Task 4 — Solution Reconstruction</div>
       <h2>Backtracking selected items &amp; complexity</h2>
       <div class="grid-2">
         <div class="card forest">
@@ -565,16 +565,16 @@
           <ol>
             <li>Start at the bottom-right optimal cell <code>(i = n, w = W)</code>.</li>
             <li>While <code>i &gt; 0</code>: compare <code>DP[i][w]</code> with <code>DP[i-1][w]</code>.</li>
-            <li>If they differ, product <em>i</em> was <strong>taken</strong>: append product <em>i</em> and subtract <code>w â† w âˆ’ wáµ¢</code>.</li>
-            <li>Decrement <code>i â† i âˆ’ 1</code> until reaching row 0.</li>
-            <li><strong>Safety assertions:</strong> verify <code>total_weight â‰¤ W</code> and <code>Î£ páµ¢ == DP[n][W]</code>.</li>
+            <li>If they differ, product <em>i</em> was <strong>taken</strong>: append product <em>i</em> and subtract <code>w ← w − wᵢ</code>.</li>
+            <li>Decrement <code>i ← i − 1</code> until reaching row 0.</li>
+            <li><strong>Safety assertions:</strong> verify <code>total_weight ≤ W</code> and <code>Σ pᵢ == DP[n][W]</code>.</li>
           </ol>
         </div>
         <div class="card">
           <h3>Complexity Analysis</h3>
           <div class="bento cols-2" style="margin-top:10px">
-            <div class="bento-cell"><div class="lbl">TIME COMPLEXITY</div><div class="big lime">Î˜(n Â· W)</div></div>
-            <div class="bento-cell"><div class="lbl">SPACE COMPLEXITY</div><div class="big">Î˜(n Â· W)</div></div>
+            <div class="bento-cell"><div class="lbl">TIME COMPLEXITY</div><div class="big lime">Θ(n · W)</div></div>
+            <div class="bento-cell"><div class="lbl">SPACE COMPLEXITY</div><div class="big">Θ(n · W)</div></div>
           </div>
           <p style="margin-top:14px"><strong>Pseudo-polynomial:</strong> Running time is polynomial in the numeric value of capacity W, not in the number of bits (log W) required to encode W.</p>
         </div>
@@ -582,37 +582,37 @@
     </section>
 
     <!-- 14: TASK 4 DP VS GREEDY -->
-    <section class="slide" data-scene="knapsack" data-title="Task 4 Â· DP vs. Greedy">
-      <div class="kicker">13 Â· Task 4 â€” Optimality Proof</div>
+    <section class="slide" data-scene="knapsack" data-title="Task 4 · DP vs. Greedy">
+      <div class="kicker">13 · Task 4 — Optimality Proof</div>
       <h2>Why Dynamic Programming beats Greedy</h2>
       <p class="lead">Exam test case: <code>n = 8</code> products, capacity <code>W = 40</code>, <code>seed = 7</code>.</p>
       <div class="bento cols-4">
         <div class="bento-cell"><div class="lbl">DP OPTIMAL PROFIT</div><div class="big lime">779</div></div>
-        <div class="bento-cell"><div class="lbl">GREEDY BY páµ¢/wáµ¢</div><div class="big amber">772</div></div>
+        <div class="bento-cell"><div class="lbl">GREEDY BY pᵢ/wᵢ</div><div class="big amber">772</div></div>
         <div class="bento-cell"><div class="lbl">WEIGHT USED</div><div class="big">38 / 40</div></div>
         <div class="bento-cell"><div class="lbl">SELECTED ITEMS</div><div class="big">#1, #4</div></div>
       </div>
       <div class="grid-3">
-        <div class="card"><h3 class="lime">Optimal Substructure</h3><p>Optimal choices for (i, w) compose directly from optimal sub-solutions (iâˆ’1, w) and (iâˆ’1, wâˆ’wáµ¢).</p></div>
-        <div class="card"><h3 class="lime">Overlapping Subproblems</h3><p>Avoids 2â¿ brute-force recursion by computing each (i, w) cell exactly once.</p></div>
-        <div class="card"><h3 class="amber">Greedy Is Suboptimal</h3><p>Sorting by profit/weight ratio fails when items cannot be splitâ€”leaving wasted capacity.</p></div>
+        <div class="card"><h3 class="lime">Optimal Substructure</h3><p>Optimal choices for (i, w) compose directly from optimal sub-solutions (i−1, w) and (i−1, w−wᵢ).</p></div>
+        <div class="card"><h3 class="lime">Overlapping Subproblems</h3><p>Avoids 2ⁿ brute-force recursion by computing each (i, w) cell exactly once.</p></div>
+        <div class="card"><h3 class="amber">Greedy Is Suboptimal</h3><p>Sorting by profit/weight ratio fails when items cannot be split—leaving wasted capacity.</p></div>
       </div>
     </section>
 
     <!-- 15: TASK 5 EVALUATION -->
-    <section class="slide" data-scene="report" data-title="Task 5 Â· Evaluation & Improvements">
-      <div class="kicker">14 Â· Task 5 â€” Technical Evaluation</div>
+    <section class="slide" data-scene="report" data-title="Task 5 · Evaluation & Improvements">
+      <div class="kicker">14 · Task 5 — Technical Evaluation</div>
       <h2>Limitations &amp; future improvements</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Component</th><th>Current Limitation</th><th>Recommended Improvement</th></tr></thead>
           <tbody>
-            <tr><td>Python Runtime</td><td>Pure-Python loops &amp; dict lookups (~15Ã— slower than C Timsort)</td><td class="hl">Vectorized NumPy arrays or Cython / Rust extension</td></tr>
-            <tr><td>Merge Sort</td><td>Recurses down to size 1; copies pre-ordered slices</td><td class="hl">Insertion Sort cutoff (n â‰¤ 24) + ordered-half skip</td></tr>
-            <tr><td>QuickSort</td><td>Theoretical Î˜(nÂ²) worst case on unlucky pivots</td><td class="hl">Introsort fallback to Heapsort if depth &gt; 2 logâ‚‚ n</td></tr>
-            <tr><td>Knapsack RAM</td><td>Full (n+1) Ã— (W+1) table in memory</td><td class="hl">1-D rolling array Î˜(W) + Hirschberg reconstruction</td></tr>
-            <tr><td>Large Capacity W</td><td>Pseudo-polynomial Î˜(nW) grows with value of W</td><td class="hl">Branch &amp; Bound, profit-indexed DP, or FPTAS</td></tr>
-            <tr><td>Multi-Constraint</td><td>Single constraint (weight W) only</td><td class="hl">2-D Knapsack <code>DP[i][w][b]</code> in Î˜(nÂ·WÂ·B)</td></tr>
+            <tr><td>Python Runtime</td><td>Pure-Python loops &amp; dict lookups (~15× slower than C Timsort)</td><td class="hl">Vectorized NumPy arrays or Cython / Rust extension</td></tr>
+            <tr><td>Merge Sort</td><td>Recurses down to size 1; copies pre-ordered slices</td><td class="hl">Insertion Sort cutoff (n ≤ 24) + ordered-half skip</td></tr>
+            <tr><td>QuickSort</td><td>Theoretical Θ(n²) worst case on unlucky pivots</td><td class="hl">Introsort fallback to Heapsort if depth &gt; 2 log₂ n</td></tr>
+            <tr><td>Knapsack RAM</td><td>Full (n+1) × (W+1) table in memory</td><td class="hl">1-D rolling array Θ(W) + Hirschberg reconstruction</td></tr>
+            <tr><td>Large Capacity W</td><td>Pseudo-polynomial Θ(nW) grows with value of W</td><td class="hl">Branch &amp; Bound, profit-indexed DP, or FPTAS</td></tr>
+            <tr><td>Multi-Constraint</td><td>Single constraint (weight W) only</td><td class="hl">2-D Knapsack <code>DP[i][w][b]</code> in Θ(n·W·B)</td></tr>
           </tbody>
         </table>
       </div>
@@ -620,15 +620,15 @@
 
     <!-- 16: LIVE DEMO & CLOSING -->
     <section class="slide" data-scene="inventory" data-title="Live Demo & Thank You">
-      <div class="kicker">15 Â· Live System &amp; Q&amp;A</div>
+      <div class="kicker">15 · Live System &amp; Q&amp;A</div>
       <h1>Thank you. Ready for live demo.</h1>
       <p class="lead">The complete interactive application, benchmark charts, Quickselect traces, DP heatmap, and documentation are deployed live and accessible from any browser.</p>
       <div class="cta-row">
         <a class="cta-big" href="https://mohamed443.pythonanywhere.com" target="_blank" rel="noopener">
-          <span>Open Live Web App</span><span class="cta-circle" aria-hidden="true">â†’</span>
+          <span>Open Live Web App</span><span class="cta-circle" aria-hidden="true">→</span>
         </a>
         <a class="cta-big ghost" href="https://github.com/mobassem231/smart-resource-allocation" target="_blank" rel="noopener">
-          <span>View GitHub Repository â†—</span>
+          <span>View GitHub Repository ↗</span>
         </a>
       </div>
       <div class="bento">
@@ -647,8 +647,8 @@
     <div class="counter"><strong id="curNum">01</strong> / <span id="totNum">16</span></div>
     <div class="progress" id="progress" aria-label="Slide progress"></div>
     <div class="hud-actions">
-      <button class="pill-btn" id="prevBtn" type="button">â† Prev</button>
-      <button class="pill-btn primary" id="nextBtn" type="button">Next â†’</button>
+      <button class="pill-btn" id="prevBtn" type="button">← Prev</button>
+      <button class="pill-btn primary" id="nextBtn" type="button">Next →</button>
     </div>
   </footer>
 </div>
@@ -694,7 +694,7 @@
 
     const card = document.createElement("button");
     card.className = "ov-card";
-    card.innerHTML = `<div class="num">${String(i + 1).padStart(2, "0")}</div><div class="ttl">${s.dataset.title}</div><div class="scn">Scene Â· ${SCENE_NAMES[s.dataset.scene]}</div>`;
+    card.innerHTML = `<div class="num">${String(i + 1).padStart(2, "0")}</div><div class="ttl">${s.dataset.title}</div><div class="scn">Scene · ${SCENE_NAMES[s.dataset.scene]}</div>`;
     card.addEventListener("click", () => { go(i); toggleOv(false); });
     ovGrid.appendChild(card);
   });
